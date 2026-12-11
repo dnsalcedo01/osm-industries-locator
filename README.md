@@ -2,7 +2,7 @@
 
 # OSM Industries Locator Dashboard
 
-An automated, radius-based industries locator and contact discovery dashboard created to help students and trainees easily find company opportunities for **Supervised In-Plant Training (SIPT)** or **On-the-Job Training (OJT)**.
+An automated, radius-based industries locator and contact discovery dashboard created to help students and trainees easily find company opportunities for **On-the-Job Training (OJT)**.
 
 Built with **PHP**, **MySQL**, **Leaflet.js**, and the **OpenStreetMap (OSM)** ecosystem (Overpass API and Nominatim).
 
@@ -11,7 +11,7 @@ Built with **PHP**, **MySQL**, **Leaflet.js**, and the **OpenStreetMap (OSM)** e
 
 ## 💡 Why This Project Was Created
 
-I created this project to easily find company and industry opportunities around my area to fulfill my **Supervised In-Plant Training (SIPT)** or **On-the-Job Training (OJT)** requirement.
+I created this project to easily find company and industry opportunities around my area to fulfill my **On-the-Job Training (OJT)** requirement.
 
 Searching for companies one by one using standard map applications and Google searches takes too much time and effort. To solve this, I built an automated web dashboard that locates nearby companies within a chosen radius, gathers their contact details, and lets you track your applications in one place.
 
