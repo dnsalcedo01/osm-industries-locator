@@ -42,7 +42,7 @@ The initial screen when you first open the dashboard.
 The central map displaying your search center and discovered companies.
 * **Center Marker & Blue Radius Circle**: Shows your location and visualizes your search boundary.
 * **Company Pins**: Every discovered company appears as a clickable pin. Clicking a pin highlights its information in the sidebar and opens a popup with its name and address.
-* **Map Layers Menu** (top navigation bar): Switch between different map styles anytime, including *Standard Street*, *OSM France*, *CyclOSM*, *Breton Map*, *Stadia Satellite*, and *Esri Satellite (Requires API key for Production)*.
+* **Map Layers Menu** (top navigation bar): Switch between different map styles anytime, including *Standard Street*, *OSM France*, *CyclOSM*, *Breton Map*, *Stadia Satellite (Requires API key for Production)*, and *Esri Satellite*.
 
 ### 3. "Find Industry/Company" Tab (Left Sidebar)
 Displays all the industrial sites, factories, warehouses, and offices found within your search area.
